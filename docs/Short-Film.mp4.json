@@ -1,0 +1,186 @@
+{
+  "width": 2000,
+  "height": 1500,
+  "fps": 30,
+  "openingFrames": 30,
+  "closingFrames": 120,
+  "strokeCount": 58861,
+  "frameCount": 3810,
+  "chapters": [
+    {
+      "title": "Warm ground",
+      "firstFrame": 30,
+      "firstStroke": 1,
+      "frames": 150,
+      "end": 248
+    },
+    {
+      "title": "Blue opening",
+      "firstFrame": 180,
+      "firstStroke": 249,
+      "frames": 180,
+      "end": 1384
+    },
+    {
+      "title": "Cloud banks",
+      "firstFrame": 360,
+      "firstStroke": 1385,
+      "frames": 240,
+      "end": 11741
+    },
+    {
+      "title": "Disc of light",
+      "firstFrame": 600,
+      "firstStroke": 11742,
+      "frames": 90,
+      "end": 12109
+    },
+    {
+      "title": "Distant headlands",
+      "firstFrame": 690,
+      "firstStroke": 12110,
+      "frames": 180,
+      "end": 18336
+    },
+    {
+      "title": "Cliffs in shadow",
+      "firstFrame": 870,
+      "firstStroke": 18337,
+      "frames": 180,
+      "end": 23303
+    },
+    {
+      "title": "The sound",
+      "firstFrame": 1050,
+      "firstStroke": 23304,
+      "frames": 120,
+      "end": 25257
+    },
+    {
+      "title": "Near shore",
+      "firstFrame": 1170,
+      "firstStroke": 25258,
+      "frames": 150,
+      "end": 31116
+    },
+    {
+      "title": "Houses at dusk",
+      "firstFrame": 1320,
+      "firstStroke": 31117,
+      "frames": 150,
+      "end": 32593
+    },
+    {
+      "title": "Wind on water",
+      "firstFrame": 1470,
+      "firstStroke": 32594,
+      "frames": 210,
+      "end": 40044
+    },
+    {
+      "title": "Broken gold",
+      "firstFrame": 1680,
+      "firstStroke": 40045,
+      "frames": 180,
+      "end": 44297
+    },
+    {
+      "title": "Reflected vermilion",
+      "firstFrame": 1860,
+      "firstStroke": 44298,
+      "frames": 120,
+      "end": 45684
+    },
+    {
+      "title": "Other crossings",
+      "firstFrame": 1980,
+      "firstStroke": 45685,
+      "frames": 120,
+      "end": 46217
+    },
+    {
+      "title": "Masts and sheer",
+      "firstFrame": 2100,
+      "firstStroke": 46218,
+      "frames": 120,
+      "end": 46806
+    },
+    {
+      "title": "Lacquer and timber",
+      "firstFrame": 2220,
+      "firstStroke": 46807,
+      "frames": 180,
+      "end": 47637
+    },
+    {
+      "title": "Lamplight",
+      "firstFrame": 2400,
+      "firstStroke": 47638,
+      "frames": 150,
+      "end": 48341
+    },
+    {
+      "title": "Worn paint and hemp",
+      "firstFrame": 2550,
+      "firstStroke": 48342,
+      "frames": 120,
+      "end": 49286
+    },
+    {
+      "title": "Two sailors",
+      "firstFrame": 2670,
+      "firstStroke": 49287,
+      "frames": 90,
+      "end": 49529
+    },
+    {
+      "title": "A first red",
+      "firstFrame": 2760,
+      "firstStroke": 49530,
+      "frames": 210,
+      "end": 52276
+    },
+    {
+      "title": "Tension in the cloth",
+      "firstFrame": 2970,
+      "firstStroke": 52277,
+      "frames": 150,
+      "end": 54380
+    },
+    {
+      "title": "Bamboo",
+      "firstFrame": 3120,
+      "firstStroke": 54381,
+      "frames": 120,
+      "end": 55692
+    },
+    {
+      "title": "Running rigging",
+      "firstFrame": 3240,
+      "firstStroke": 55693,
+      "frames": 120,
+      "end": 55911
+    },
+    {
+      "title": "Wind aloft",
+      "firstFrame": 3360,
+      "firstStroke": 55912,
+      "frames": 90,
+      "end": 56332
+    },
+    {
+      "title": "The bow wave",
+      "firstFrame": 3450,
+      "firstStroke": 56333,
+      "frames": 150,
+      "end": 58200
+    },
+    {
+      "title": "Gulls and last light",
+      "firstFrame": 3600,
+      "firstStroke": 58201,
+      "frames": 90,
+      "end": 58861
+    }
+  ]
+}
